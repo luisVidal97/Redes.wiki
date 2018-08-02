@@ -1,5 +1,5 @@
 Welcome to the Redes wiki!
-# ¿Qué es un red?
+# ¿Qué es una red?
 Es un sistema de comunicación entre dispositivos autónomos diversos en tiempo real que permite compartir información.
 Nota: los bits de datos son convertidos en hondas electromagnéticas o  de radio que se mueven por el ambiente.
 Tiene ventajas como: reducción de costos al compartir información, mejorías en la organización y comunicación, estandarización de aplicaciones, entre otras.
