@@ -4,7 +4,7 @@ Es un sistema de comunicación entre dispositivos autónomos diversos en tiempo 
 Nota: los bits de datos son convertidos en hondas electromagnéticas o  de radio que se mueven por el ambiente.
 Tiene ventajas como: reducción de costos al compartir información, mejorías en la organización y comunicación, estandarización de aplicaciones, entre otras.
 # Elementos de una red de computadores:
-Físicos: nodos y enlaces. <br>
+Físicos: nodos(host, impresoras, enrutadores) que poseen una dirección (dirección ethernet o internet) única mediante una secuencia de bytes; y enlaces. <br>
 Lógicos: control y administración, Software para la comunicación.
 # Clasificación del las rede(distancia geográfica de los nodos):
 -LAN(local area network)
@@ -27,6 +27,8 @@ se cuentan con unos dispositivos:
 nodos: computadores, impresoras...
 enlaces: cables , red inalámbrica...
 
+La información viaja a través de redes de conmutación de paquetes: los datos se dividen en fragmentos denominados paquetes que se manejan individualmente donde cada uno contiene información de quien lo envía y hacia donde se dirige
+
 # 2.6.Redes punto a punto Vs. redes basadas en servidor
 Dependiendo de su funcionamiento, se clasifica en:
 -Redes punto a punto: no hay servidores especializados, equipos semejantes,  y cada usuario  determina que recursos compartir en su propio equipo.
@@ -40,5 +42,8 @@ InternetWorking:conectar redes con diferente tecnologia
 # 2.8. Modelos de referencia, protocolos y redes basadas en niveles
 La estructura de una red esa compuesta por un conjunto de niveles, donde cada capa ofrece servicios a las capas superiores.
 modelo de referencia:  es aquel que permite definir el alcance y la arquitectura de un sistema. Visión, esquema o abstracción que define el alcance, estructura y mecanismos de un sistema.
-Los protocolos son reglas y procedimientos para comunicarse. Transmitir datos sobre la red tiene que dividirse en pasos sistematicos discretos.
+
+Los protocolos son reglas y procedimientos que definen como comunicarse los dispositivos. Transmitir datos sobre la red tiene que dividirse en pasos sistemáticos discretos. Ejemplo: Protocolo de transferencia de hipertexto(HTTP)
+![](https://drive.google.com/file/d/1mFXZWvbY-f-6KJN7IWPq2OmfLzva3xIw/view?usp=sharing)
+
 
