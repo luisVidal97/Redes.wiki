@@ -43,7 +43,8 @@ InternetWorking:conectar redes con diferente tecnologia
 La estructura de una red esa compuesta por un conjunto de niveles, donde cada capa ofrece servicios a las capas superiores.
 modelo de referencia:  es aquel que permite definir el alcance y la arquitectura de un sistema. Visión, esquema o abstracción que define el alcance, estructura y mecanismos de un sistema.
 
-Los protocolos son reglas y procedimientos que definen como comunicarse los dispositivos. Transmitir datos sobre la red tiene que dividirse en pasos sistemáticos discretos. Ejemplo: Protocolo de transferencia de hipertexto(HTTP)
+Los protocolos son reglas y procedimientos que definen como comunicarse los dispositivos. Transmitir datos sobre la red tiene que dividirse en pasos sistemáticos discretos. Ejemplo: Protocolo de transferencia de hipertexto(HTTP)<br>
 Capas de las redes.[image](https://drive.google.com/file/d/1mFXZWvbY-f-6KJN7IWPq2OmfLzva3xIw/view?usp=sharing)
-
+Transmitir información desde el programa hasta el usuario final es un proceso complejo. Para facilitar este proceso, se diferencian una serie de capas separadas. El modelo de capas desacopla la aplicación de protocolos de traducción física de la red hardware y la topología de las conexiones de red.
+[image](https://drive.google.com/file/d/1QIjAwSMUvtLdCbYWusM9NX2JgN6rgY8-/view?usp=sharing)
 
