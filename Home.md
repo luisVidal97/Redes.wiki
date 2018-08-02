@@ -44,6 +44,6 @@ La estructura de una red esa compuesta por un conjunto de niveles, donde cada ca
 modelo de referencia:  es aquel que permite definir el alcance y la arquitectura de un sistema. Visión, esquema o abstracción que define el alcance, estructura y mecanismos de un sistema.
 
 Los protocolos son reglas y procedimientos que definen como comunicarse los dispositivos. Transmitir datos sobre la red tiene que dividirse en pasos sistemáticos discretos. Ejemplo: Protocolo de transferencia de hipertexto(HTTP)
-![](https://drive.google.com/file/d/1mFXZWvbY-f-6KJN7IWPq2OmfLzva3xIw/view?usp=sharing)
+Capas de las redes.[image](https://drive.google.com/file/d/1mFXZWvbY-f-6KJN7IWPq2OmfLzva3xIw/view?usp=sharing)
 
 
