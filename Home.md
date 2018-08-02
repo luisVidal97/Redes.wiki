@@ -48,4 +48,11 @@ Capas de las redes.[image](https://drive.google.com/file/d/1mFXZWvbY-f-6KJN7IWPq
 Transmitir información desde el programa hasta el usuario final es un proceso complejo. Para facilitar este proceso, se diferencian una serie de capas separadas. El modelo de capas desacopla la aplicación de protocolos de traducción física de la red hardware y la topología de las conexiones de red.<br>
 modelo estandar de 4 capas TCP/IP [image](https://drive.google.com/file/d/1QIjAwSMUvtLdCbYWusM9NX2JgN6rgY8-/view?usp=sharing)
 
+## CAPAS
+### Capa host-red: <br>
+### Capa de internet: <br>
+define como se organizan los bits y los bytes de datos en los grupos más grandes llamados paquetes, y el esquema de direccionamiento por el cual diferentes las máquinas se encuentran entre sí(enrutamiento y direccionamiento). El más conocido es IP(único que java entiende). Se divide en IPv4(direcciones 32 bit) e IPv6(direcciones 128 bit). La información se envía a través de paquetes llamados datagrama. Se encarga de conectar redes heterogéneas.
+### Capa de transporte: <br>
+es responsable de garantizar que los paquetes se reciban en el orden en que 
+fueron enviados y no se pierden ni corrompen datos. 
 
