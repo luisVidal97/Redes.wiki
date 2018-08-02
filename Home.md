@@ -45,6 +45,7 @@ modelo de referencia:  es aquel que permite definir el alcance y la arquitectura
 
 Los protocolos son reglas y procedimientos que definen como comunicarse los dispositivos. Transmitir datos sobre la red tiene que dividirse en pasos sistemáticos discretos. Ejemplo: Protocolo de transferencia de hipertexto(HTTP)<br>
 Capas de las redes.[image](https://drive.google.com/file/d/1mFXZWvbY-f-6KJN7IWPq2OmfLzva3xIw/view?usp=sharing)
-Transmitir información desde el programa hasta el usuario final es un proceso complejo. Para facilitar este proceso, se diferencian una serie de capas separadas. El modelo de capas desacopla la aplicación de protocolos de traducción física de la red hardware y la topología de las conexiones de red.
-[image](https://drive.google.com/file/d/1QIjAwSMUvtLdCbYWusM9NX2JgN6rgY8-/view?usp=sharing)
+Transmitir información desde el programa hasta el usuario final es un proceso complejo. Para facilitar este proceso, se diferencian una serie de capas separadas. El modelo de capas desacopla la aplicación de protocolos de traducción física de la red hardware y la topología de las conexiones de red.<br>
+modelo estandar de 4 capas TCP/IP [image](https://drive.google.com/file/d/1QIjAwSMUvtLdCbYWusM9NX2JgN6rgY8-/view?usp=sharing)
+
 
