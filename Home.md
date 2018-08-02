@@ -1,10 +1,11 @@
 Welcome to the Redes wiki!
 # ¿Qué es un red?
-Es un sistema de comunicación entre dispositivos autónomos diverso en tiempo real que permite compartir información. Nota: los bits de datos son convertidos en hondas electromagnéticas o  de radio que se mueven por el ambiente.
-Tiene ventajas como: reducción de costos al compartir información, mejorías en la organización y comunicacion, estandarización de aplicaciones...
+Es un sistema de comunicación entre dispositivos autónomos diversos en tiempo real que permite compartir información.
+Nota: los bits de datos son convertidos en hondas electromagnéticas o  de radio que se mueven por el ambiente.
+Tiene ventajas como: reducción de costos al compartir información, mejorías en la organización y comunicación, estandarización de aplicaciones, entre otras.
 # Elementos de una red de computadores:
-Físicos: nodos y enlaces.
-Lógicos: control y administración, Software para la comunicación
+Físicos: nodos y enlaces. <br>
+Lógicos: control y administración, Software para la comunicación.
 # Clasificación del las rede(distancia geográfica de los nodos):
 -LAN(local area network)
 -WAN(wide area network)
