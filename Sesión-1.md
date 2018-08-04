@@ -1,4 +1,3 @@
-# *Sesión 1*
 # ¿Qué es una red?
 Es un sistema de comunicación entre dispositivos autónomos diversos en tiempo real que permite compartir información.
 Nota: los bits de datos son convertidos en hondas electromagnéticas o  de radio que se mueven por el ambiente.
