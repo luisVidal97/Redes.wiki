@@ -22,8 +22,8 @@ Se encarga de proporcionar una transmisión libre de errores y de realizar el ac
 ### Nivel de red:
 Es el respnsable del direccionamiento de los mensajes  y la conversación de las direcciones y nombre lógicos a direcciones físicas. Determina el enrutamiento desde el equipo origen al destino. Manejan DATAGRAMAS.
 # Modelo de referencia OSI(capa 4-7)
-
-
+Nivel de transporte:
+Establece, controla y libera las conexiones de transporte, las cuales son conexiones de extremo a extremo entre los sistemas de comunicación. La unidad a manejar son los PAQUETES  o SEGMENTOS. Asegur un canal de comunicación libre de errores
 
 # Internet
 Es la red basada en IP más grande del mundo.Es
