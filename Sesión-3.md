@@ -8,12 +8,37 @@ Se utiliza para redes con un gran número de host. <br>
 Se utiliza para redes medianas
 ### Direcciones clase C(Prefijo/24):<br>
 Se utiliza para redes LAN pequeñas.
-### Direcciones clase D(Prefijo/24):<br>
-### Direcciones clase E(Prefijo/24):<br>
+### Direcciones clase D:<br>
+Permite enviar información desde un host a un grupo de host dentro de la red.
+### Direcciones clase E:<br>
+Se utiliza para fines experimentales.
 
-En la actualidad se utiliza un esquema de direccionamiento Classless para el manejo de direcciones IP, en el cual se utiliza un prefijo de red que permite identificar cuántos de los bits de la dirección corresponden a la identificación de la red.
+Debido al crecimiento de internet que llevo al agotamiento de las direcciones, en la actualidad se utiliza un esquema de direccionamiento Classless para el manejo de direcciones IP, en el cual se utiliza un prefijo de red que permite identificar cuántos de los bits de la dirección corresponden a la identificación de la red. 
+ 
+En el protocolo  TCP/IP soportan un  tipo especial de interfaz denominada interfaz loopback  que se le asigna el nombre de localhost. Se utiliza para comprobar el correcot funcionamiento de  del protocolo IP en el equipo local  donde se envía un datagrama que solo llega al nivel de red y se devuelve.
 
+Una vez identificados los equipos que van a interactuar dentro de una red, se sigue el proceso de enrutamiento que utilza los mecanismos  definidos por el protocolo de internet (IP) para el envio de datagramas a través de las redes. 
 
-# Describir DNS
+# Describir DNS(DOMAIN NAME SYSTEM)
+Inventado en 1984,  es una base de datos distribuida que permite usar nombres  jerárquicos sencillos  para identificar 
+ equipos y comunicarse en la red.
+
+![componentes](https://www.monografias.com/trabajos107/dns-domain-name-system-ii/img10.png)
+
+Espacio de nombres del dominio  es la base de dato DNS estructurada tipo árbol donde cada nodo es un dominio y tiene subdominios asignados.
+Estructura jerárquica:
+![nodos](https://sistemas.com/termino/wp-content/uploads/DNS.png)
+Nombres FQDN(Fully Qualified Domain Names): icesi.edu.co.
+NombreComutador.DominioDNS
+-Dominio raiz
+-Dominio de alto nivel
 
 # Aplicar los Factory methods de la API de Java
+Clase INETADDRESS proporciona un acceso neutro a las direcciones IP, hace referencia a un objeto dentro de la red.
+Para su uso se emplean los factory methods(aquellos métodos estáticos que devuelven una insancia de esa misma clase) disponibles dentro de la definición de la clase.
+
+-static InetAddress getLocalHost() throws UnknownHostException: devuelve objeto  InetAddress correspondiente a la máquina actual.
+-static InetAddress getByName(String host) throws UnknownHostException: devuelve objeto  InetAddress correspondiente al ingresado por parametro.
+-static InetAddress[] getAllByName(String host) throws UnknownHostException: devuelve arreglo de objetos InetAddress correspondientes a cada una de las direcciones IP conocidas por el nombre del host especificado.
+
+Métodos de instancia
