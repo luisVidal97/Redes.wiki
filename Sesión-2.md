@@ -29,7 +29,7 @@ Establece, controla y libera las conexiones de transporte, las cuales son conexi
 Es la red basada en IP más grande del mundo.Es
 simplemente una gran colección de computadoras que han acordado hablar entre sí en una
 forma estándar.
-# Firewall
+# Firewall(mecanismo de control y monitoreo)
 Hardware y software que controla el acceso de una computadora a la red y de elementos de la red a la computadora, por motivos de seguridad. Es el responsable de inspeccionar cada paquete que te paso o sale de la interfaz de red  y lo acepta o rechaza de acuerdo a con un conjunto de normas. Opera en la capa de transporte o internet.
 # Proxy server
-Los servidores proxy es un intermediario en la peticiones de recursos. Opera en la capa de aplicación 
+Los servidores proxy es un intermediario en la peticiones de recursos. Opera en la capa de aplicación. Tiene distintos fines: seguridad, rendimiento, anonimato. 
