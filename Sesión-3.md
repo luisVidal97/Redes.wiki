@@ -1,7 +1,7 @@
 # Explicar el direccionamiento en Internet
 Para que un equipo se identifique en una red, este necesita de una dirección única que lo diferencie de los demás. A esto se le llama la dirección IP. Cada una define la identificación de la red y la identificación del  host dentro de la misma: 
 Dirección IP= (Red, Host) <br>
-Anteriormente, para el manejo de direcciones IP se utilizaba un esquema de direccionamiento Classful donde las direcciones se encontraban divididas en  dos partes: una que define cuales bit se utilizan para identificar a la red y la otra define cuales bits identifican a cada equipo de esa red.  Se utiliza la mascara de red que que identifica cuales equipos estan en un red.Existen 5 clases:
+Anteriormente, para el manejo de direcciones IP se utilizaba un esquema de direccionamiento Classful donde las direcciones se encontraban divididas en  dos partes: una que define cuales bits se utilizan para identificar a la red y la otra define cuales bits identifican a cada equipo de esa red.  Se utiliza la mascara de red que identifica cuales equipos están en una red.Existen 5 clases:
 ### Direcciones clase A(Prefijo/8): <br>
 Se utiliza para redes con un gran número de host. <br>
 ### Direcciones clase B(Prefijo/16): <br>
@@ -15,7 +15,7 @@ Se utiliza para fines experimentales.
 
 Debido al crecimiento de internet que llevo al agotamiento de las direcciones, en la actualidad se utiliza un esquema de direccionamiento Classless para el manejo de direcciones IP, en el cual se utiliza un prefijo de red que permite identificar cuántos de los bits de la dirección corresponden a la identificación de la red. 
  
-En el protocolo  TCP/IP soportan un  tipo especial de interfaz denominada interfaz loopback  que se le asigna el nombre de localhost. Se utiliza para comprobar el correcot funcionamiento de  del protocolo IP en el equipo local  donde se envía un datagrama que solo llega al nivel de red y se devuelve.
+En el protocolo  TCP/IP soportan un  tipo especial de interfaz denominada interfaz loopback  que se le asigna el nombre de localhost. Se utiliza para comprobar el correcto funcionamiento del protocolo IP en el equipo local  donde se envía un datagrama que solo llega al nivel de red y se devuelve.
 
 Una vez identificados los equipos que van a interactuar dentro de una red, se sigue el proceso de enrutamiento que utilza los mecanismos  definidos por el protocolo de internet (IP) para el envio de datagramas a través de las redes. 
 
@@ -25,7 +25,7 @@ Inventado en 1984,  es una base de datos distribuida que permite usar nombres  j
 
 ![componentes](https://www.monografias.com/trabajos107/dns-domain-name-system-ii/img10.png)
 
-Espacio de nombres del dominio  es la base de dato DNS estructurada tipo árbol donde cada nodo es un dominio y tiene subdominios asignados.
+Espacio de nombres del dominio  es la base de datos DNS estructurada tipo árbol donde cada nodo es un dominio y tiene subdominios asignados.
 Estructura jerárquica:
 ![nodos](https://sistemas.com/termino/wp-content/uploads/DNS.png)
 Nombres FQDN(Fully Qualified Domain Names): icesi.edu.co.
