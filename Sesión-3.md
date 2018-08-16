@@ -37,8 +37,14 @@ NombreComutador.DominioDNS
 Clase INETADDRESS proporciona un acceso neutro a las direcciones IP, hace referencia a un objeto dentro de la red.
 Para su uso se emplean los factory methods(aquellos métodos estáticos que devuelven una insancia de esa misma clase) disponibles dentro de la definición de la clase.
 
--static InetAddress getLocalHost() throws UnknownHostException: devuelve objeto  InetAddress correspondiente a la máquina actual.
--static InetAddress getByName(String host) throws UnknownHostException: devuelve objeto  InetAddress correspondiente al ingresado por parametro.
--static InetAddress[] getAllByName(String host) throws UnknownHostException: devuelve arreglo de objetos InetAddress correspondientes a cada una de las direcciones IP conocidas por el nombre del host especificado.
+-static InetAddress getLocalHost() throws UnknownHostException: devuelve objeto  InetAddress correspondiente a la máquina actual. <br>
+-static InetAddress getByName(String host) throws UnknownHostException: devuelve objeto  InetAddress correspondiente al ingresado por parametro.<br>
+-static InetAddress[] getAllByName(String host) throws UnknownHostException: devuelve arreglo de objetos InetAddress correspondientes a cada una de las direcciones IP conocidas por el nombre del host especificado.<br>
 
-Métodos de instancia
+## Métodos de instancia
+-byte[] getAddress(): devuelve arreglo de bytes correspondiente  la dirección IP. No entendi <br>
+-String getHostName():devuelve el nombre del host representado por el objeto.
+-String getHosAddress()
+-boolean isMulticastAddress()
+-String toStrin()
+-boolean equals(Object other)
