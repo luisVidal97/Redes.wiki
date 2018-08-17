@@ -16,7 +16,10 @@ Se utiliza para fines experimentales.
 Debido al crecimiento de internet que llevo al agotamiento de las direcciones, en la actualidad se utiliza un esquema de direccionamiento Classless para el manejo de direcciones IP, en el cual se utiliza un prefijo de red que permite identificar cuántos de los bits de la dirección corresponden a la identificación de la red. 
  
 En el protocolo  TCP/IP soportan un  tipo especial de interfaz denominada interfaz loopback  que se le asigna el nombre de localhost. Se utiliza para comprobar el correcto funcionamiento del protocolo IP en el equipo local  donde se envía un datagrama que solo llega al nivel de red y se devuelve.
-
+IPv4 = 32 bits, IPv6= 128 bits
+0.0.0.0 ruta por defecto 
+1.1.1.1 se reserva loopback
+Las direcciones son dinámicas, y son asignadas por la red de internet.
 Una vez identificados los equipos que van a interactuar dentro de una red, se sigue el proceso de enrutamiento que utilza los mecanismos  definidos por el protocolo de internet (IP) para el envio de datagramas a través de las redes. 
 
 # Describir DNS(DOMAIN NAME SYSTEM)
