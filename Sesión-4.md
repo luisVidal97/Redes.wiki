@@ -20,5 +20,8 @@ que es muy importante para los protocolos simples de petición-respuesta.
 # Unidades métricas  de cantidad de información
 
 ![metricas](https://despejandoincognitas.files.wordpress.com/2014/02/1620886_768216763208277_166309387_n.jpg)
+A nivel de red--> potencia de 10
+A nivel de datos--> potencia de 2
+
 
 # Aplicación de analisis de red para la investigación de amenazas cibernéticas.
