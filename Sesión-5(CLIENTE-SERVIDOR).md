@@ -1,6 +1,11 @@
 Cliente/servidor(concepto de software para la comunicación de procesos) es la arquitectura más utilizado para el intercambio  de datos en una red.
 Cliente se encarga de  de solicitar un servicio.
 Servidor se encarga de proporcionar dicho servicio.
+
+Repsuesta a una de los preguntas: datos, procesamiento y presentación
+estudiar el termino de escalabilidad. Ver diapositivas
+
+
 ## PROCESO CLIENTE
 Actua como front-end y se encarga de enviar un mensaje al servidor solicitandole que realice una tarea.
 * Manejor de la interfaz de usuario.
@@ -19,13 +24,13 @@ Cuenta con mecanismos de control de concurrencia.
 # TIPOS DE ARQUITECTURA CLIENTE/SERVIDOR
 ### ARQUITECTURA DE 2 NIVELES
 Proceso cliente se comunica directamente con el proceso servidor y consta de dos computadores:  un cliente y un servidor.Excelente para ambiente pequeños
-### ARQUITECTURA DE 2 NIVELES
+### ARQUITECTURA DE 3 NIVELES
 Introduce un agente entre el cliente y el servidor.Se divide en:
 * Capa de presentación
 * Capa de funcionalidad
 * Capa de lógica de los datos
 ### ARQUITECTURA DE N-NIVELES
-Los servidores requeridos por el cliente se encuentran dispersos en varios servidores.Se maneja diferentes niveles.
+Los servidores requeridos por el cliente se encuentran dispersos en varios servidores.Se maneja diferentes niveles. Eficiencia: Hay un costo.
 
 # VENTAJAS DE CLIENTE/SERVIDOR
 * Sistema abierto
