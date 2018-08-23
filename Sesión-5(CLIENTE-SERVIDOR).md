@@ -53,12 +53,12 @@ Los servidores requeridos por el cliente se encuentran dispersos en varios servi
 ### PUERTO
 Es un número entre 0 y 65536 que permite identificar a un proceso en un computador. Esquemas para la asignación de puertos:
 * Asignación universal: se maneja un rango de números fijos asociados a los procesos más solicitados.
-* Asignación dinámica: emisor solicita al  receptor que le asigne un número de puerto por medio del cual se pueda establecer la comunicación deseada  y se utiliza una autoridad central.
+* Asignación dinámica: emisor solicita al  receptor que le asigne un número de puerto por medio del cual se pueda establecer la comunicación deseada  y se utiliza una autoridad central.Hay un número de 1024 asignados que no se pueden asignar.
 ### SOCKET
 Es un conector de red, es el extremo de un enlace de comunicación de dos vías entre dos programas que se ejecutan en la red. Una aplicación crea un socket al epecificar 3 elementos:
 -la dirección IP del equipo.
--el puerto ue la aplicación esta utilizando.
--el tipo de servicio(TCP o UDP) utilizado por la aplicación.
+-el puerto que la aplicación esta utilizando.
+-el tipo de servicio(TCP orientado a conexión o UDP no orientado a conexion) utilizado por la aplicación.
 
 
 
