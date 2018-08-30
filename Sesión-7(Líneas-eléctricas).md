@@ -80,6 +80,7 @@ escasez de espectro.
 Se usa para corto alcance. Son relativamente 
 direccionales, económicos y fáciles de construir, pero tienen un gran inconveniente: no atraviesan objetos 
 sólidos.
+![infrarrojos](https://lozanne.files.wordpress.com/2014/07/topologia-de-red-inalambrica-wi-fi.jpg)
 
 # Transmisión por ondas de luz
-
+![t por luz](https://www.monografias.com/trabajos12/reina/Image754.jpg)
