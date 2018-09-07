@@ -16,5 +16,27 @@ tramas que llegan a cualquiera de las líneas se envían por todas las demás. S
 tiempo colisionarán, al igual que en un cable coaxial.
 Un puente conecta dos o más redes LAN.Los puentes ofrecen un desempeño muy superior al de los hubs, además el aislamiento entre los puer￾tos del puente también significa que las líneas de entrada pueden operar a distintas velocidades, e incluso 
 tal vez con distintos tipos de redes.
+los puentes modernos funcionan por lo general con un tipo de red, y los enrutadores 
+(que veremos en breve) son los que se usan para unir redes de distintos tipos. 
+Los switches son otro nombre para los puentes modernos
+
+
+
+los enrutadores, que son distintos de todos los 
+anteriores componentes. Cuando un paquete llega a un enrutador, se quita el encabezado y el terminador 
+de la trama, y se pasa el campo de carga útil de la trama (sombreado en la figura 4-45) al software de 
+enrutamiento. Este software usa el encabezado del paquete para elegir una línea de salida. 
+
+
+las puertas de enlace de transporte. Estos dispositivos conectan dos 
+computadoras que utilizan diferentes protocolos de transporte orientados a conexión.
+
+as puertas de enlace de aplicación entienden el formato y contenido de los datos; y pue￾den traducir los mensajes de un formato a otro. 
+
+
+# Redes LAN virtuales
+
+
+
 
 
