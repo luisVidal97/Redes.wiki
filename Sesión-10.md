@@ -68,6 +68,8 @@ Las puertas de enlace de aplicación entienden el formato y contenido de los dat
 
 # Redes LAN virtuales
 Es un método para crear redes lógicas independientes dentro de una misma red física. Varias VLAN pueden coexistir en un único conmutador físico o en una única red física. 
-
+Las redes VLAN se basan en switches especialmente diseñados para este propósito. Para configurar 
+una red VLAN, el administrador de la red decide cuántas VLAN habrá, qué computadoras habrá en cuál 
+VLAN y cómo se llamarán las VLAN.
 
 
